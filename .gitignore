@@ -1,9 +1,9 @@
 target/
 .idea/
 *.iml
-.vscode/
 .classpath
 .project
 .settings/
-.env
 *.log
+config.bat
+node_modules
